@@ -1,6 +1,8 @@
 # WCAG audit
 
-Voor deze sprint gaan we bezig met toegankelijkheid. We kijken of een website toegankelijk is voor alle mensen. Ik heb gekozen voor de Prinsenstichting waar mijn moeder werkt.  
+Voor deze sprint gaan we bezig met toegankelijkheid. We kijken of een website toegankelijk is voor alle mensen. Ik heb gekozen voor de Prinsenstichting waar mijn moeder werkt.
+
+https://www.prinsenstichting.nl/#   
 
 <img width="540" alt="Schermafbeelding 2024-10-14 om 17 56 23" src="https://github.com/user-attachments/assets/5b441d14-c66d-43e5-9db0-e3b48bca3903">
 
